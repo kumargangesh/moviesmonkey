@@ -1,0 +1,196 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: #333;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.headingandinput {
+    /* border: 1px solid white; */
+    padding: 2%;
+    width: 70%;
+    margin: 4% auto;
+}
+
+.headingandinput h1 {
+    color: white;
+    font-weight: bolder;
+    font-size: 60px;
+}
+
+.moviesearch {
+    margin: 3% auto;
+}
+
+.moviesearch .movieinput {
+    background-color: #333;
+    border: 1px solid #181717;
+    color: white;
+    border-radius: 5px;
+}
+
+.moviesearch .movieinput:hover {
+    transition: .5s;
+    background-color: #494949;
+}
+
+.top5 {
+    font-size: 20px;
+    font-weight: bolder;
+    color: white;
+}
+
+.recommendbtn {
+    font-weight: bolder;
+    border-radius: 5px;
+    background-color: #333;
+    border: 1px solid #181717;
+    color: white;
+}
+
+.recommendbtn:hover {
+    transition: .5s;
+    border: 1px solid #bd2c00;
+    color: #bd2c00;
+}
+
+.indimovie {
+    border: 1px solid white;
+    padding: 5%;
+    color: white;
+    border-radius: 5px;
+}
+
+.indimovie:hover {
+    transition: .5s;
+    border-radius: 10px;
+}
+
+.indimovie h4:hover {
+    transition: 1s;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.movieslist {
+    border: 1px solid white;
+}
+
+.movieslist li {
+    border: 1px solid white;
+}
+
+@media(min-width : 350px) {
+    .headingandinput {
+        width: 95%;
+        /* border: 1px solid white; */
+        margin-top: 20%;
+    }
+
+    .headingandinput h1 {
+        font-size: 25px;
+    }
+
+    .moviesearch {
+        margin: 5% auto;
+        /* border: 1px solid white; */
+    }
+
+    .moviesearch .movieinput {
+        width: 98%;
+        height: 50px;
+        padding: .5% 3%;
+        font-size: 13px;
+    }
+
+    .recommendbtn {
+        width: 40%;
+        height: 55px;
+        margin-top: 5%;
+        font-size: 14px;
+    }
+
+    .indimovie{
+        margin-top: 5%;
+    }
+
+    .indimovie h4{
+        font-size: 15px;
+    }
+
+    .indimovie p{
+        font-size: 17px;
+    }
+}
+
+@media(min-width : 650px) {
+    .headingandinput {
+        width: 90%;
+    }
+
+    .headingandinput h1 {
+        font-size: 40px;
+    }
+
+    .moviesearch {
+        margin: 3% auto;
+    }
+
+    .moviesearch .movieinput {
+        width: 80%;
+        height: 50px;
+        padding: .5% 1%;
+        font-size: 17px;
+    }
+
+    .recommendbtn {
+        width: 15%;
+        height: 55px;
+        font-size: 17px;
+        margin-top: 2%;
+    }
+
+    .indimovie h4{
+        font-size: 13px;
+    }
+}
+
+@media(min-width : 900px) {
+    .headingandinput {
+        width: 70%;
+        margin-top: 4%;
+    }
+
+    .headingandinput h1 {
+        font-size: 60px;
+    }
+
+    .moviesearch {
+        margin: 3% auto;
+    }
+
+    .moviesearch .movieinput {
+        width: 80%;
+        height: 50px;
+        padding: .5% 1%;
+        font-size: 17px;
+    }
+
+    .recommendbtn {
+        width: 15%;
+        height: 55px;
+        font-size: 17px;
+        margin-top: 2%;
+    }
+
+    .indimovie h4{
+        font-size: 20px;
+    }
+
+    .indimovie p{
+        font-size: 17px;
+    }
+}
